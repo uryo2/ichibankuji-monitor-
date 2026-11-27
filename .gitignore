@@ -1,0 +1,7 @@
+# Keep local secrets and runtime logs/DB out of git
+config.json
+config.yaml
+data/
+__pycache__/
+*.pyc
+.DS_Store

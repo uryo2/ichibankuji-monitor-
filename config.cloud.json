@@ -1,0 +1,42 @@
+{
+  "target": {
+    "name": "一番くじ NARUTO-ナルト- 疾風伝 サスケvsイタチ編",
+    "search_queries": [
+      "一番くじ サスケvsイタチ",
+      "一番くじ NARUTO サスケ イタチ ロット"
+    ],
+    "must_include_groups": [
+      ["一番くじ"],
+      ["NARUTO", "ナルト"],
+      ["サスケ"],
+      ["イタチ"]
+    ],
+    "lot_keywords": [
+      "ロット", "1ロット", "1 ロット", "カートン", "全種", "フルコンプ", "全アソート", "まとめ売り", "全80", "80点", "80個", "販促", "くじ券", "1box"
+    ],
+    "exclude_keywords": [
+      "中古", "単品", "バラ売り", "アクスタのみ", "タオルのみ", "下位賞のみ", "キーホルダーのみ", "クリアファイルのみ"
+    ],
+    "min_price": 25000,
+    "max_price": 150000
+  },
+  "monitoring": {
+    "interval_seconds": 300,
+    "request_delay_seconds": 2.0,
+    "enabled_sites": {
+      "rakuten": true,
+      "yahoo": true,
+      "amazon": true,
+      "surugaya": true,
+      "animate": true,
+      "mercari": false
+    }
+  },
+  "notifications": {
+    "macos_desktop": false,
+    "discord_webhook_url": "",
+    "slack_webhook_url": "",
+    "line_channel_access_token": "",
+    "line_user_id": ""
+  }
+}
